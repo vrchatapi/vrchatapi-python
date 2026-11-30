@@ -237,7 +237,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_user_prints**
-> list[ModelPrint] get_user_prints(user_id)
+> list[ModelPrint] get_user_prints(user_id, n=n, offset=offset)
 
 Get Own Prints
 
@@ -274,10 +274,12 @@ with vrchatapi.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = vrchatapi.PrintsApi(api_client)
     user_id = 'user_id_example' # str | Must be a valid user ID.
+n = 56 # int | The number of prints to return. (optional)
+offset = 56 # int | A zero-based offset from the default object sorting from where search results start. (optional)
 
     try:
         # Get Own Prints
-        api_response = api_instance.get_user_prints(user_id)
+        api_response = api_instance.get_user_prints(user_id, n=n, offset=offset)
         pprint(api_response)
     except ApiException as e:
         print("Exception when calling PrintsApi->get_user_prints: %s\n" % e)
@@ -288,6 +290,8 @@ with vrchatapi.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **user_id** | **str**| Must be a valid user ID. | 
+ **n** | **int**| The number of prints to return. | [optional] 
+ **offset** | **int**| A zero-based offset from the default object sorting from where search results start. | [optional] 
 
 ### Return type
 
@@ -306,6 +310,7 @@ Name | Type | Description  | Notes
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 **200** |  |  -  |
+**400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 **401** | Error response due to missing auth cookie. |  -  |
 **403** | Error response when trying to request another user&#39;s prints. |  -  |
 
