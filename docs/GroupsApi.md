@@ -1889,9 +1889,9 @@ n = 60 # int | The number of objects to return. (optional) (default to 60)
 offset = 56 # int | A zero-based offset from the default object sorting from where search results start. (optional)
 start_date = '2013-10-20T19:20:30+01:00' # datetime | The start date of the search range. (optional)
 end_date = '2013-10-20T19:20:30+01:00' # datetime | The end date of the search range. (optional)
-actor_ids = 'usr_00000000-0000-0000-0000-000000000000,usr_11111111-1111-1111-1111-111111111111' # str | The comma-separated actor ids to search for. (optional)
-event_types = 'group.member.remove,group.instance.kick' # str | The comma-separated event types to search for. (optional)
-target_ids = 'usr_00000000-0000-0000-0000-000000000000,usr_11111111-1111-1111-1111-111111111111' # str | The comma-separated target ids to search for. (optional)
+actor_ids = ['actor_ids_example'] # list[str] | Filter by the users who performed the action. (optional)
+event_types = ['event_types_example'] # list[str] | Filter by event type. (optional)
+target_ids = ['target_ids_example'] # list[str] | Filter by the IDs the actions were taken on. (optional)
 
     try:
         # Get Group Audit Logs
@@ -1910,9 +1910,9 @@ Name | Type | Description  | Notes
  **offset** | **int**| A zero-based offset from the default object sorting from where search results start. | [optional] 
  **start_date** | **datetime**| The start date of the search range. | [optional] 
  **end_date** | **datetime**| The end date of the search range. | [optional] 
- **actor_ids** | **str**| The comma-separated actor ids to search for. | [optional] 
- **event_types** | **str**| The comma-separated event types to search for. | [optional] 
- **target_ids** | **str**| The comma-separated target ids to search for. | [optional] 
+ **actor_ids** | [**list[str]**](str.md)| Filter by the users who performed the action. | [optional] 
+ **event_types** | [**list[str]**](str.md)| Filter by event type. | [optional] 
+ **target_ids** | [**list[str]**](str.md)| Filter by the IDs the actions were taken on. | [optional] 
 
 ### Return type
 
@@ -1931,6 +1931,7 @@ Name | Type | Description  | Notes
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 **200** |  |  -  |
+**400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 **401** | Error response due to missing auth cookie. |  -  |
 **403** | Error response when trying to perform operations on a group you are not member of. |  -  |
 **404** | The requested resource does not exist. The message varies by resource and by route, and only some name the id. Worlds sometimes answer &#x60;model &lt;worldId&gt; not found&#x60; instead of &#x60;World &lt;worldId&gt; not found&#x60;. |  -  |

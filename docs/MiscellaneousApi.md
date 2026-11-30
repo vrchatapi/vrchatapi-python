@@ -538,11 +538,11 @@ No authorization required
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_info_push**
-> list[InfoPush] get_info_push(require=require, include=include)
+> list[InfoPush] get_info_push(require, include, discover=discover)
 
 Show Information Notices
 
-IPS (Info Push System) is a system for VRChat to push out dynamic information to the client. This is primarily used by the Quick-Menu info banners, but can also be used to e.g. alert you to update your game to the latest version.  `include` is used to query what Information Pushes should be included in the response. If include is missing or empty, then no notices will normally be returned. This is an \"any of\" search.  `require` is used to limit what Information Pushes should be included in the response. This is usually used in combination with `include`, and is an \"all of\" search.
+IPS (Info Push System) is a system for VRChat to push out dynamic information to the client. This is primarily used by the Quick-Menu info banners, but can also be used to e.g. alert you to update your game to the latest version.
 
 ### Example
 
@@ -574,12 +574,13 @@ configuration.api_key['authCookie'] = 'YOUR_API_KEY'
 with vrchatapi.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = vrchatapi.MiscellaneousApi(api_client)
-    require = 'require_example' # str | Tags to include (comma-separated). All of the tags needs to be present. (optional)
-include = 'include_example' # str | Tags to include (comma-separated). Any of the tags needs to be present. (optional)
+    require = ['require_example'] # list[str] | Filter by tags. An entry needs all of them.
+include = ['include_example'] # list[str] | Filter by tags. An entry needs at least one of them.
+discover = True # bool |  (optional)
 
     try:
         # Show Information Notices
-        api_response = api_instance.get_info_push(require=require, include=include)
+        api_response = api_instance.get_info_push(require, include, discover=discover)
         pprint(api_response)
     except ApiException as e:
         print("Exception when calling MiscellaneousApi->get_info_push: %s\n" % e)
@@ -589,8 +590,9 @@ include = 'include_example' # str | Tags to include (comma-separated). Any of th
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **require** | **str**| Tags to include (comma-separated). All of the tags needs to be present. | [optional] 
- **include** | **str**| Tags to include (comma-separated). Any of the tags needs to be present. | [optional] 
+ **require** | [**list[str]**](str.md)| Filter by tags. An entry needs all of them. | 
+ **include** | [**list[str]**](str.md)| Filter by tags. An entry needs at least one of them. | 
+ **discover** | **bool**|  | [optional] 
 
 ### Return type
 
