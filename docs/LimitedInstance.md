@@ -19,6 +19,7 @@ Name | Type | Description | Notes
 **friend_occupants** | **list[object]** |  | 
 **full** | **bool** |  | [default to False]
 **group_access_type** | [**GroupAccessType**](GroupAccessType.md) |  | [optional] 
+**has_capacity_for_you** | **bool** |  | [optional] 
 **id** | **str** | InstanceID can be \&quot;offline\&quot; on User profiles if you are not friends with that user and \&quot;private\&quot; if you are friends and user is in private instance. | 
 **instance_id** | **str** | InstanceID can be \&quot;offline\&quot; on User profiles if you are not friends with that user and \&quot;private\&quot; if you are friends and user is in private instance. | 
 **language_ratio** | **dict(str, object)** |  | 
