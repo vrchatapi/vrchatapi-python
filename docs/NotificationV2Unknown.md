@@ -6,7 +6,7 @@ A notification whose `type` has no schema of its own.
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **data** | [**NotificationV2Data**](NotificationV2Data.md) |  | 
-**type** | [**NotificationV2Type**](NotificationV2Type.md) |  | 
+**type** | **str** |  | 
 **can_delete** | **bool** |  | 
 **category** | **str** |  | 
 **created_at** | **datetime** |  | 

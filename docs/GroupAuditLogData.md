@@ -73,7 +73,9 @@ Name | Type | Description | Notes
 **is_management_role** | **bool** | Whether the role is a management role. | [optional] 
 **allow_group_join_prompt** | [**GroupAuditLogBooleanChange**](GroupAuditLogBooleanChange.md) |  | [optional] 
 **links** | [**GroupAuditLogStringListChange**](GroupAuditLogStringListChange.md) |  | [optional] 
-**nameplate_id** | [**GroupAuditLogFileIDChange**](GroupAuditLogFileIDChange.md) |  | [optional] 
+**nameplate_anchor** | [**GroupAuditLogNameplateAnchorChange**](GroupAuditLogNameplateAnchorChange.md) |  | [optional] 
+**nameplate_id** | [**GroupAuditLogNullableFileIDChange**](GroupAuditLogNullableFileIDChange.md) |  | [optional] 
+**nameplate_version** | [**GroupAuditLogNullableIntegerChange**](GroupAuditLogNullableIntegerChange.md) |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 
