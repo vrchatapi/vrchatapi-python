@@ -20,6 +20,7 @@ Name | Type | Description | Notes
 **listing_date** | **str** |  | 
 **lock** | **bool** |  | [optional] 
 **lowest_price** | **int** |  | [optional] 
+**major_updated_at** | **datetime** |  | 
 **name** | **str** |  | 
 **pending_upload** | **bool** |  | [optional] [default to False]
 **performance** | [**AvatarPerformance**](AvatarPerformance.md) |  | 

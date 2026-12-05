@@ -44,6 +44,7 @@ Name | Type | Description | Notes
 **icon_version** | **int** |  | [optional] 
 **join_state** | **object** |  | [optional] 
 **name** | **object** |  | [optional] 
+**nameplate_anchor** | **object** |  | [optional] 
 **privacy** | [**GroupPrivacy**](GroupPrivacy.md) |  | [optional] 
 **rules** | **object** |  | [optional] 
 **members_only** | **object** |  | [optional] 
@@ -73,7 +74,6 @@ Name | Type | Description | Notes
 **is_management_role** | **bool** | Whether the role is a management role. | [optional] 
 **allow_group_join_prompt** | [**GroupAuditLogBooleanChange**](GroupAuditLogBooleanChange.md) |  | [optional] 
 **links** | [**GroupAuditLogStringListChange**](GroupAuditLogStringListChange.md) |  | [optional] 
-**nameplate_anchor** | [**GroupAuditLogNameplateAnchorChange**](GroupAuditLogNameplateAnchorChange.md) |  | [optional] 
 **nameplate_id** | [**GroupAuditLogNullableFileIDChange**](GroupAuditLogNullableFileIDChange.md) |  | [optional] 
 **nameplate_version** | [**GroupAuditLogNullableIntegerChange**](GroupAuditLogNullableIntegerChange.md) |  | [optional] 
 

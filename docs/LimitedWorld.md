@@ -16,6 +16,7 @@ Name | Type | Description | Notes
 **image_url** | **str** |  | 
 **is_hype_train_eligible** | **bool** |  | [optional] 
 **labs_publication_date** | **str** |  | 
+**major_updated_at** | **datetime** |  | 
 **name** | **str** |  | 
 **occupants** | **int** |  | [default to 0]
 **organization** | **str** |  | [default to 'vrchat']

@@ -20,6 +20,7 @@ Name | Type | Description | Notes
 **instances** | **list[list[object]]** | Will always be an empty list when unauthenticated. | [optional] 
 **is_hype_train_eligible** | **bool** |  | [optional] 
 **labs_publication_date** | **str** |  | 
+**major_updated_at** | **datetime** |  | 
 **name** | **str** |  | 
 **namespace** | **str** |  | [optional] 
 **occupants** | **int** | Will always be &#x60;0&#x60; when unauthenticated. | [optional] [default to 0]
