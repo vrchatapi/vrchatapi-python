@@ -575,7 +575,7 @@ with vrchatapi.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = vrchatapi.MiscellaneousApi(api_client)
     require = ['require_example'] # list[str] | Filter by tags. An entry needs all of them.
-include = ['include_example'] # list[str] | Filter by tags. An entry needs at least one of them. An empty `include` filters nothing.
+include = ['include_example'] # list[str] | Filter by tags. An entry needs at least one of them.
 discover = True # bool |  (optional)
 
     try:
@@ -591,7 +591,7 @@ discover = True # bool |  (optional)
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **require** | [**list[str]**](str.md)| Filter by tags. An entry needs all of them. | 
- **include** | [**list[str]**](str.md)| Filter by tags. An entry needs at least one of them. An empty &#x60;include&#x60; filters nothing. | 
+ **include** | [**list[str]**](str.md)| Filter by tags. An entry needs at least one of them. | 
  **discover** | **bool**|  | [optional] 
 
 ### Return type

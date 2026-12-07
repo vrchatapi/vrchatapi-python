@@ -647,7 +647,7 @@ configuration.api_key['authCookie'] = 'YOUR_API_KEY'
 with vrchatapi.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = vrchatapi.NotificationsApi(api_client)
-    limit = 100 # int | The maximum number of entries to get. (optional)
+    limit = 56 # int | The maximum number of notifications to get. The route returns no more than one page, and takes no offset. (optional)
 
     try:
         # List NotificationV2s
@@ -661,7 +661,7 @@ with vrchatapi.ApiClient(configuration) as api_client:
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **limit** | **int**| The maximum number of entries to get. | [optional] 
+ **limit** | **int**| The maximum number of notifications to get. The route returns no more than one page, and takes no offset. | [optional] 
 
 ### Return type
 
@@ -680,6 +680,7 @@ Name | Type | Description  | Notes
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 **200** | Returns a list of NotificationV2 objects. |  -  |
+**400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 **401** | Error response due to missing auth cookie. |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
