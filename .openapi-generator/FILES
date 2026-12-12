@@ -634,9 +634,7 @@ docs/WebsocketInstanceQueueJoinedEncoded.md
 docs/WebsocketInstanceQueueReady.md
 docs/WebsocketInstanceQueueReadyEncoded.md
 docs/WebsocketMessage.md
-docs/WebsocketMessageError.md
 docs/WebsocketMessageUnknown.md
-docs/WebsocketMessageUntyped.md
 docs/WebsocketModifiedImageUpdate.md
 docs/WebsocketModifiedImageUpdateEncoded.md
 docs/WebsocketNotification.md
@@ -1321,9 +1319,7 @@ vrchatapi/models/websocket_instance_queue_joined_encoded.py
 vrchatapi/models/websocket_instance_queue_ready.py
 vrchatapi/models/websocket_instance_queue_ready_encoded.py
 vrchatapi/models/websocket_message.py
-vrchatapi/models/websocket_message_error.py
 vrchatapi/models/websocket_message_unknown.py
-vrchatapi/models/websocket_message_untyped.py
 vrchatapi/models/websocket_modified_image_update.py
 vrchatapi/models/websocket_modified_image_update_encoded.py
 vrchatapi/models/websocket_notification.py
