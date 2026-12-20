@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **favorite_id** | **str** |  | 
 **id** | **str** |  | 
 **tags** | **list[str]** |  | 
-**avatar** | [**Avatar**](Avatar.md) |  | [optional] 
+**avatar** | [**FavoriteGroupAvatar**](FavoriteGroupAvatar.md) |  | [optional] 
 **type** | **str** |  | 
 **world** | [**FavoriteGroupWorld**](FavoriteGroupWorld.md) |  | [optional] 
 

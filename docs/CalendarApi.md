@@ -221,7 +221,7 @@ minimum_interest_count = 5 # int | Filter for calendar event discovery. (optiona
 minimum_remaining_minutes = 10 # int | Filter for calendar event discovery. (optional)
 upcoming_offset_minutes = 10080 # int | Filter for calendar event discovery. (optional)
 n = 60 # int | The number of objects to return. (optional) (default to 60)
-next_cursor = 'next_cursor_example' # str | Cursor returned from previous calendar discovery queries (see nextCursor property of the schema CalendarEventDiscovery). (optional)
+next_cursor = 'next_cursor_example' # str | The `nextCursor` from the previous page. (optional)
 require_linked_instance = True # bool |  (optional)
 upcoming_sort = vrchatapi.CalendarEventDiscoverySort() # CalendarEventDiscoverySort |  (optional)
 
@@ -247,7 +247,7 @@ Name | Type | Description  | Notes
  **minimum_remaining_minutes** | **int**| Filter for calendar event discovery. | [optional] 
  **upcoming_offset_minutes** | **int**| Filter for calendar event discovery. | [optional] 
  **n** | **int**| The number of objects to return. | [optional] [default to 60]
- **next_cursor** | **str**| Cursor returned from previous calendar discovery queries (see nextCursor property of the schema CalendarEventDiscovery). | [optional] 
+ **next_cursor** | **str**| The &#x60;nextCursor&#x60; from the previous page. | [optional] 
  **require_linked_instance** | **bool**|  | [optional] 
  **upcoming_sort** | [**CalendarEventDiscoverySort**](.md)|  | [optional] 
 
@@ -740,7 +740,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_group_calendar_events**
-> PaginatedCalendarEventList get_group_calendar_events(group_id, date=date, n=n, offset=offset, limit=limit, after=after, sort=sort)
+> PaginatedCalendarEventList get_group_calendar_events(group_id, date=date, n=n, offset=offset, limit=limit, after=after, next_cursor=next_cursor, sort=sort)
 
 List a group's calendar events
 
@@ -782,11 +782,12 @@ n = 60 # int | The number of objects to return. (optional) (default to 60)
 offset = 56 # int | A zero-based offset from the default object sorting from where search results start. (optional)
 limit = 100 # int | The maximum number of entries to get. (optional)
 after = '2013-10-20T19:20:30+01:00' # datetime | Only return events starting after this date. (optional)
+next_cursor = 'next_cursor_example' # str | The `nextCursor` from the previous page. (optional)
 sort = 'startTime_ascending' # str |  (optional)
 
     try:
         # List a group's calendar events
-        api_response = api_instance.get_group_calendar_events(group_id, date=date, n=n, offset=offset, limit=limit, after=after, sort=sort)
+        api_response = api_instance.get_group_calendar_events(group_id, date=date, n=n, offset=offset, limit=limit, after=after, next_cursor=next_cursor, sort=sort)
         pprint(api_response)
     except ApiException as e:
         print("Exception when calling CalendarApi->get_group_calendar_events: %s\n" % e)
@@ -802,6 +803,7 @@ Name | Type | Description  | Notes
  **offset** | **int**| A zero-based offset from the default object sorting from where search results start. | [optional] 
  **limit** | **int**| The maximum number of entries to get. | [optional] 
  **after** | **datetime**| Only return events starting after this date. | [optional] 
+ **next_cursor** | **str**| The &#x60;nextCursor&#x60; from the previous page. | [optional] 
  **sort** | **str**|  | [optional] 
 
 ### Return type

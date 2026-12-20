@@ -13,7 +13,7 @@ Name | Type | Description | Notes
 **gradient_start** | **str** | Six hexadecimal digits, without a leading &#x60;#&#x60;. | [optional] 
 **image_url** | **str** |  | [optional] 
 **inventory_items_to_instantiate** | **list[str]** | Only in bundles | [optional] 
-**mask_tag** | **str** |  | [optional] 
+**mask_tag** | [**ImageMask**](ImageMask.md) |  | [optional] 
 **prop_id** | **str** |  | [optional] 
 **prop_kind** | **int** |  | [optional] 
 **viewfinder_bundle_id** | **str** |  | [optional] 

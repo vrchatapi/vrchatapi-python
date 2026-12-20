@@ -321,7 +321,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_avatar**
-> Avatar get_avatar(avatar_id)
+> Avatar get_avatar(avatar_id, get_listing_data=get_listing_data)
 
 Get Avatar
 
@@ -358,10 +358,11 @@ with vrchatapi.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = vrchatapi.AvatarsApi(api_client)
     avatar_id = 'avatar_id_example' # str | Must be a valid avatar ID.
+get_listing_data = True # bool |  (optional)
 
     try:
         # Get Avatar
-        api_response = api_instance.get_avatar(avatar_id)
+        api_response = api_instance.get_avatar(avatar_id, get_listing_data=get_listing_data)
         pprint(api_response)
     except ApiException as e:
         print("Exception when calling AvatarsApi->get_avatar: %s\n" % e)
@@ -372,6 +373,7 @@ with vrchatapi.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **avatar_id** | **str**| Must be a valid avatar ID. | 
+ **get_listing_data** | **bool**|  | [optional] 
 
 ### Return type
 
@@ -390,6 +392,7 @@ Name | Type | Description  | Notes
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 **200** |  |  -  |
+**400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 **401** | Error response due to missing auth cookie. |  -  |
 **404** | The requested resource does not exist. The message varies by resource and by route, and only some name the id. Worlds sometimes answer &#x60;model &lt;worldId&gt; not found&#x60; instead of &#x60;World &lt;worldId&gt; not found&#x60;. |  -  |
 

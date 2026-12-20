@@ -1020,7 +1020,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_files**
-> list[File] get_files(tag=tag, user_id=user_id, n=n, offset=offset)
+> list[File] get_files(gallery_id=gallery_id, tag=tag, user_id=user_id, n=n, offset=offset)
 
 List Files
 
@@ -1056,14 +1056,15 @@ configuration.api_key['authCookie'] = 'YOUR_API_KEY'
 with vrchatapi.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = vrchatapi.FilesApi(api_client)
-    tag = 'tag_example' # str | Tag, for example \"icon\" or \"gallery\", not included by default. (optional)
+    gallery_id = 'gallery_id_example' # str | The avatar whose gallery to list. Required when `tag` is `avatargallery`. (optional)
+tag = 'tag_example' # str | Tag, for example \"icon\" or \"gallery\", not included by default. (optional)
 user_id = 'user_id_example' # str | UserID, will always generate a 500 permission error. (optional)
 n = 60 # int | The number of objects to return. (optional) (default to 60)
 offset = 56 # int | A zero-based offset from the default object sorting from where search results start. (optional)
 
     try:
         # List Files
-        api_response = api_instance.get_files(tag=tag, user_id=user_id, n=n, offset=offset)
+        api_response = api_instance.get_files(gallery_id=gallery_id, tag=tag, user_id=user_id, n=n, offset=offset)
         pprint(api_response)
     except ApiException as e:
         print("Exception when calling FilesApi->get_files: %s\n" % e)
@@ -1073,6 +1074,7 @@ offset = 56 # int | A zero-based offset from the default object sorting from whe
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
+ **gallery_id** | **str**| The avatar whose gallery to list. Required when &#x60;tag&#x60; is &#x60;avatargallery&#x60;. | [optional] 
  **tag** | **str**| Tag, for example \&quot;icon\&quot; or \&quot;gallery\&quot;, not included by default. | [optional] 
  **user_id** | **str**| UserID, will always generate a 500 permission error. | [optional] 
  **n** | **int**| The number of objects to return. | [optional] [default to 60]
@@ -1095,6 +1097,7 @@ Name | Type | Description  | Notes
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 **200** |  |  -  |
+**400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 **401** | Error response due to missing auth cookie. |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)

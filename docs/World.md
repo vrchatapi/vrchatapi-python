@@ -27,6 +27,7 @@ Name | Type | Description | Notes
 **namespace** | **str** |  | [optional] 
 **occupants** | **int** | Will always be &#x60;0&#x60; when unauthenticated. | [optional] [default to 0]
 **organization** | **str** |  | [default to 'vrchat']
+**pending_upload** | **bool** |  | [optional] 
 **popularity** | **int** |  | [default to 0]
 **preview_youtube_id** | **str** |  | [optional] 
 **private_occupants** | **int** | Will always be &#x60;0&#x60; when unauthenticated. | [optional] [default to 0]

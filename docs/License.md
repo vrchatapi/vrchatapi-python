@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **for_action** | [**LicenseAction**](LicenseAction.md) |  | 
-**for_id** | **str** | Either a AvatarID, LicenseGroupID, PermissionID or ProductID. This depends on the &#x60;forType&#x60; field. | 
+**for_id** | **str** | The ID of what the license is for, of the type given by &#x60;forType&#x60;. | 
 **for_name** | **str** |  | 
 **for_type** | [**LicenseType**](LicenseType.md) |  | 
 

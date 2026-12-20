@@ -43,6 +43,7 @@ docs/AvatarPublishedListing.md
 docs/AvatarStyle.md
 docs/AvatarStyles.md
 docs/AvatarUnityPackageURLObject.md
+docs/AvatarUnityPackageURLObject1.md
 docs/AvatarsApi.md
 docs/Badge.md
 docs/Balance.md
@@ -134,10 +135,12 @@ docs/EconomyPayoutEligibility.md
 docs/EconomyPayoutList.md
 docs/EconomyPayoutStatus.md
 docs/EconomyStatus.md
+docs/EconomySubscription.md
 docs/EquipInventoryItemRequest.md
 docs/Error.md
 docs/Favorite.md
 docs/FavoriteGroup.md
+docs/FavoriteGroupAvatar.md
 docs/FavoriteGroupContents.md
 docs/FavoriteGroupContentsItem.md
 docs/FavoriteGroupContentsItemAvatar.md
@@ -279,6 +282,7 @@ docs/GroupTransferable.md
 docs/GroupTransferableRequirements.md
 docs/GroupUserVisibility.md
 docs/GroupsApi.md
+docs/HeldLicense.md
 docs/HypeTrain.md
 docs/HypeTrainLevel.md
 docs/ImageAnimationStyle.md
@@ -556,6 +560,7 @@ docs/TwoFactorAuthType.md
 docs/TwoFactorEmailCode.md
 docs/TwoFactorRecoveryCode.md
 docs/TwoFactorRecoveryCodes.md
+docs/UnavailableAvatar.md
 docs/UnavailableWorld.md
 docs/UnityPackage.md
 docs/UpdateAssetReviewNotesRequest.md
@@ -667,6 +672,7 @@ docs/WebsocketUserUpdateEncoded.md
 docs/WebsocketUserUpdateUser.md
 docs/World.md
 docs/WorldFavoriteList.md
+docs/WorldFeedback.md
 docs/WorldMetadata.md
 docs/WorldPublishStatus.md
 docs/WorldRating.md
@@ -747,6 +753,7 @@ vrchatapi/models/avatar_published_listing.py
 vrchatapi/models/avatar_style.py
 vrchatapi/models/avatar_styles.py
 vrchatapi/models/avatar_unity_package_url_object.py
+vrchatapi/models/avatar_unity_package_url_object1.py
 vrchatapi/models/badge.py
 vrchatapi/models/balance.py
 vrchatapi/models/ban_group_member_request.py
@@ -835,10 +842,12 @@ vrchatapi/models/economy_payout_eligibility.py
 vrchatapi/models/economy_payout_list.py
 vrchatapi/models/economy_payout_status.py
 vrchatapi/models/economy_status.py
+vrchatapi/models/economy_subscription.py
 vrchatapi/models/equip_inventory_item_request.py
 vrchatapi/models/error.py
 vrchatapi/models/favorite.py
 vrchatapi/models/favorite_group.py
+vrchatapi/models/favorite_group_avatar.py
 vrchatapi/models/favorite_group_contents.py
 vrchatapi/models/favorite_group_contents_item.py
 vrchatapi/models/favorite_group_contents_item_avatar.py
@@ -976,6 +985,7 @@ vrchatapi/models/group_search_sort.py
 vrchatapi/models/group_transferable.py
 vrchatapi/models/group_transferable_requirements.py
 vrchatapi/models/group_user_visibility.py
+vrchatapi/models/held_license.py
 vrchatapi/models/hype_train.py
 vrchatapi/models/hype_train_level.py
 vrchatapi/models/image_animation_style.py
@@ -1244,6 +1254,7 @@ vrchatapi/models/two_factor_auth_type.py
 vrchatapi/models/two_factor_email_code.py
 vrchatapi/models/two_factor_recovery_code.py
 vrchatapi/models/two_factor_recovery_codes.py
+vrchatapi/models/unavailable_avatar.py
 vrchatapi/models/unavailable_world.py
 vrchatapi/models/unity_package.py
 vrchatapi/models/update_asset_review_notes_request.py
@@ -1354,6 +1365,7 @@ vrchatapi/models/websocket_user_update_encoded.py
 vrchatapi/models/websocket_user_update_user.py
 vrchatapi/models/world.py
 vrchatapi/models/world_favorite_list.py
+vrchatapi/models/world_feedback.py
 vrchatapi/models/world_metadata.py
 vrchatapi/models/world_publish_status.py
 vrchatapi/models/world_rating.py

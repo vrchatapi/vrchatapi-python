@@ -20,11 +20,11 @@ Method | HTTP request | Description
 
 
 # **get_assigned_permissions**
-> list[Permission] get_assigned_permissions()
+> object get_assigned_permissions(condensed=condensed)
 
 Get Assigned Permissions
 
-Returns a list of all permissions currently granted by the user. Permissions are assigned e.g. by subscribing to VRC+.
+Returns the permissions granted to the current user.
 
 ### Example
 
@@ -56,21 +56,25 @@ configuration.api_key['authCookie'] = 'YOUR_API_KEY'
 with vrchatapi.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = vrchatapi.MiscellaneousApi(api_client)
-    
+    condensed = True # bool | Return an object keyed by permission name instead of a list. (optional)
+
     try:
         # Get Assigned Permissions
-        api_response = api_instance.get_assigned_permissions()
+        api_response = api_instance.get_assigned_permissions(condensed=condensed)
         pprint(api_response)
     except ApiException as e:
         print("Exception when calling MiscellaneousApi->get_assigned_permissions: %s\n" % e)
 ```
 
 ### Parameters
-This endpoint does not need any parameter.
+
+Name | Type | Description  | Notes
+------------- | ------------- | ------------- | -------------
+ **condensed** | **bool**| Return an object keyed by permission name instead of a list. | [optional] 
 
 ### Return type
 
-[**list[Permission]**](Permission.md)
+**object**
 
 ### Authorization
 
@@ -84,7 +88,7 @@ This endpoint does not need any parameter.
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** |  |  -  |
+**200** | Returns the permissions granted to the current user. |  -  |
 **401** | Error response due to missing auth cookie. |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)

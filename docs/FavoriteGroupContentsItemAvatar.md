@@ -4,7 +4,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**avatar** | [**Avatar**](Avatar.md) |  | [optional] 
+**avatar** | [**FavoriteGroupAvatar**](FavoriteGroupAvatar.md) |  | [optional] 
 **type** | **str** |  | 
 **favorite_id** | **str** |  | 
 **id** | **str** |  | 
