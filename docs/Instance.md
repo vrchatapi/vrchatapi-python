@@ -22,6 +22,8 @@ Name | Type | Description | Notes
 **display_name** | **str** |  | [optional] 
 **display_vibe_id** | **str** |  | [optional] 
 **dominant_language** | **str** | A BCP-47 language tag. | [optional] 
+**friend_icons** | **list[str]** | The &#x60;iconUrl&#x60; of each entry in &#x60;friendOccupants&#x60;, in the same order. | [optional] 
+**friend_occupants** | [**list[InstanceFriendOccupant]**](InstanceFriendOccupant.md) |  | [optional] 
 **friends** | **str** | A users unique ID, usually in the form of &#x60;usr_c1644b5b-3ca4-45b4-97c6-a2a0de70d469&#x60;. Legacy players can have old IDs in the form of &#x60;8JoV9XEdpo&#x60;. The ID can never be changed. | [optional] 
 **full** | **bool** |  | [default to False]
 **game_server_version** | **int** |  | [optional] 

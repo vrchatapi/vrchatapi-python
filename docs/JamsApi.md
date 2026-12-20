@@ -242,7 +242,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_jams**
-> list[Jam] get_jams(type=type)
+> list[Jam] get_jams(type=type, states=states)
 
 Show jams list
 
@@ -279,10 +279,11 @@ with vrchatapi.ApiClient(configuration) as api_client:
     # Create an instance of the API class
     api_instance = vrchatapi.JamsApi(api_client)
     type = 'avatar' # str | Only show jams of this type (`avatar` or `world`). (optional)
+states = [vrchatapi.JamState()] # list[JamState] | Only show jams in one of these states. (optional)
 
     try:
         # Show jams list
-        api_response = api_instance.get_jams(type=type)
+        api_response = api_instance.get_jams(type=type, states=states)
         pprint(api_response)
     except ApiException as e:
         print("Exception when calling JamsApi->get_jams: %s\n" % e)
@@ -293,6 +294,7 @@ with vrchatapi.ApiClient(configuration) as api_client:
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **type** | **str**| Only show jams of this type (&#x60;avatar&#x60; or &#x60;world&#x60;). | [optional] 
+ **states** | [**list[JamState]**](JamState.md)| Only show jams in one of these states. | [optional] 
 
 ### Return type
 
@@ -311,6 +313,7 @@ Name | Type | Description  | Notes
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 **200** |  |  -  |
+**400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 **401** | Error response due to missing auth cookie. |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)

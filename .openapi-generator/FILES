@@ -351,6 +351,7 @@ docs/InstanceDiscoveryCapacityLimit.md
 docs/InstanceDiscoveryMode.md
 docs/InstanceDiscoveryPlatform.md
 docs/InstanceDiscoveryWorldPool.md
+docs/InstanceFriendOccupant.md
 docs/InstanceHypeTrain.md
 docs/InstanceOptions.md
 docs/InstancePlatforms.md
@@ -381,6 +382,7 @@ docs/InviteMessageType.md
 docs/InviteRequest.md
 docs/InviteResponse.md
 docs/Jam.md
+docs/JamState.md
 docs/JamStateChangeDates.md
 docs/JamSubmission.md
 docs/JamsApi.md
@@ -1046,6 +1048,7 @@ vrchatapi/models/instance_discovery_capacity_limit.py
 vrchatapi/models/instance_discovery_mode.py
 vrchatapi/models/instance_discovery_platform.py
 vrchatapi/models/instance_discovery_world_pool.py
+vrchatapi/models/instance_friend_occupant.py
 vrchatapi/models/instance_hype_train.py
 vrchatapi/models/instance_options.py
 vrchatapi/models/instance_platforms.py
@@ -1073,6 +1076,7 @@ vrchatapi/models/invite_message_type.py
 vrchatapi/models/invite_request.py
 vrchatapi/models/invite_response.py
 vrchatapi/models/jam.py
+vrchatapi/models/jam_state.py
 vrchatapi/models/jam_state_change_dates.py
 vrchatapi/models/jam_submission.py
 vrchatapi/models/join_group_request.py

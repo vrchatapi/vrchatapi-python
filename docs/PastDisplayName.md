@@ -5,6 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **display_name** | **str** |  | 
+**override_cooldown** | **bool** |  | 
 **reverted** | **bool** |  | 
 **updated_at** | **datetime** |  | 
 

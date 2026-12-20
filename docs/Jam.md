@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **id** | **str** |  | 
 **is_visible** | **bool** |  | 
 **more_info** | **str** |  | 
-**state** | **str** | One of: - submissions_open - closed | 
+**state** | [**JamState**](JamState.md) |  | 
 **state_change_dates** | [**JamStateChangeDates**](JamStateChangeDates.md) |  | 
 **submission_content_gate_date** | **datetime** |  | 
 **submission_content_gated** | **bool** |  | 
