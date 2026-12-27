@@ -38,7 +38,7 @@ class InfoPushDataControlOption(object):
     openapi_types = {
         'id': 'str',
         'label': 'LocalizedString',
-        'params': 'dict(str, object)'
+        'params': 'dict[str, object]'
     }
 
     attribute_map = {
@@ -114,7 +114,7 @@ class InfoPushDataControlOption(object):
 
 
         :return: The params of this InfoPushDataControlOption.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._params
 
@@ -124,7 +124,7 @@ class InfoPushDataControlOption(object):
 
 
         :param params: The params of this InfoPushDataControlOption.  # noqa: E501
-        :type params: dict(str, object)
+        :type params: dict[str, object]
         """
         if self.local_vars_configuration.client_side_validation and params is None:  # noqa: E501
             raise ValueError("Invalid value for `params`, must not be `None`")  # noqa: E501

@@ -106,8 +106,7 @@ class InventoryMetadata(object):
             self.image_url = image_url
         if inventory_items_to_instantiate is not None:
             self.inventory_items_to_instantiate = inventory_items_to_instantiate
-        if mask_tag is not None:
-            self.mask_tag = mask_tag
+        self.mask_tag = mask_tag
         if prop_id is not None:
             self.prop_id = prop_id
         if prop_kind is not None:

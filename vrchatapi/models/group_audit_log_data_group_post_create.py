@@ -169,8 +169,6 @@ class GroupAuditLogDataGroupPostCreate(object):
         :param image_id: The image_id of this GroupAuditLogDataGroupPostCreate.  # noqa: E501
         :type image_id: str
         """
-        if self.local_vars_configuration.client_side_validation and image_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `image_id`, must not be `None`")  # noqa: E501
 
         self._image_id = image_id
 

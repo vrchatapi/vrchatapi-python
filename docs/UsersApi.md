@@ -1333,7 +1333,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_user_all_group_permissions**
-> dict(str, list[GroupPermissions]) get_user_all_group_permissions(user_id, group_ids=group_ids)
+> dict[str, list[GroupPermissions]] get_user_all_group_permissions(user_id, group_ids=group_ids)
 
 Get user's permissions for all joined groups.
 
@@ -1389,7 +1389,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-**dict(str, list[GroupPermissions])**
+**dict[str, list[GroupPermissions]]**
 
 ### Authorization
 

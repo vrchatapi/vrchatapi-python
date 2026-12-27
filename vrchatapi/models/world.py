@@ -50,7 +50,7 @@ class World(object):
         'heat': 'int',
         'id': 'str',
         'image_url': 'str',
-        'instance_names': 'dict(str, str)',
+        'instance_names': 'dict[str, str]',
         'instances': 'list[list[object]]',
         'is_hype_train_eligible': 'bool',
         'labs_publication_date': 'str',
@@ -580,7 +580,7 @@ class World(object):
         The display name of each instance, keyed by instance ID.  # noqa: E501
 
         :return: The instance_names of this World.  # noqa: E501
-        :rtype: dict(str, str)
+        :rtype: dict[str, str]
         """
         return self._instance_names
 
@@ -591,7 +591,7 @@ class World(object):
         The display name of each instance, keyed by instance ID.  # noqa: E501
 
         :param instance_names: The instance_names of this World.  # noqa: E501
-        :type instance_names: dict(str, str)
+        :type instance_names: dict[str, str]
         """
 
         self._instance_names = instance_names

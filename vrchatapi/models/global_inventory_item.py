@@ -39,7 +39,7 @@ class GlobalInventoryItem(object):
         'acquisition': 'str',
         'attribution': 'GlobalInventoryItemAttribution',
         'collections': 'list[str]',
-        'default_attributes': 'dict(str, InventoryDefaultAttributesValue)',
+        'default_attributes': 'dict[str, InventoryDefaultAttributesValue]',
         'description': 'str',
         'equip_slot': 'str',
         'equip_slots': 'list[str]',
@@ -55,7 +55,7 @@ class GlobalInventoryItem(object):
         'product_id': 'object',
         'tags': 'list[str]',
         'template_id': 'str',
-        'user_attributes': 'dict(str, InventoryDefaultAttributesValue)',
+        'user_attributes': 'dict[str, InventoryDefaultAttributesValue]',
         'validate_user_attributes': 'bool'
     }
 
@@ -209,7 +209,7 @@ class GlobalInventoryItem(object):
 
 
         :return: The default_attributes of this GlobalInventoryItem.  # noqa: E501
-        :rtype: dict(str, InventoryDefaultAttributesValue)
+        :rtype: dict[str, InventoryDefaultAttributesValue]
         """
         return self._default_attributes
 
@@ -219,7 +219,7 @@ class GlobalInventoryItem(object):
 
 
         :param default_attributes: The default_attributes of this GlobalInventoryItem.  # noqa: E501
-        :type default_attributes: dict(str, InventoryDefaultAttributesValue)
+        :type default_attributes: dict[str, InventoryDefaultAttributesValue]
         """
         if self.local_vars_configuration.client_side_validation and default_attributes is None:  # noqa: E501
             raise ValueError("Invalid value for `default_attributes`, must not be `None`")  # noqa: E501
@@ -577,7 +577,7 @@ class GlobalInventoryItem(object):
 
 
         :return: The user_attributes of this GlobalInventoryItem.  # noqa: E501
-        :rtype: dict(str, InventoryDefaultAttributesValue)
+        :rtype: dict[str, InventoryDefaultAttributesValue]
         """
         return self._user_attributes
 
@@ -587,7 +587,7 @@ class GlobalInventoryItem(object):
 
 
         :param user_attributes: The user_attributes of this GlobalInventoryItem.  # noqa: E501
-        :type user_attributes: dict(str, InventoryDefaultAttributesValue)
+        :type user_attributes: dict[str, InventoryDefaultAttributesValue]
         """
         if self.local_vars_configuration.client_side_validation and user_attributes is None:  # noqa: E501
             raise ValueError("Invalid value for `user_attributes`, must not be `None`")  # noqa: E501

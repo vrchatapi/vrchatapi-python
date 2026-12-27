@@ -99,8 +99,8 @@ Name | Type | Description | Notes
 **ios_app_version** | **list[str]** | Current app version for iOS | 
 **ios_version** | [**APIConfigIOSVersion**](APIConfigIOSVersion.md) |  | 
 **jobs_email** | **str** | VRChat&#39;s job application email | 
-**loading_screen_weights** | [**dict(str, APIConfigLoadingScreenWeights)**](APIConfigLoadingScreenWeights.md) |  | [optional] 
-**low_memory_go_home_timeout** | [**dict(str, APIConfigLowMemoryGoHomeTimeoutValue)**](APIConfigLowMemoryGoHomeTimeoutValue.md) |  | [optional] 
+**loading_screen_weights** | [**dict[str, APIConfigLoadingScreenWeights]**](APIConfigLoadingScreenWeights.md) |  | [optional] 
+**low_memory_go_home_timeout** | [**dict[str, APIConfigLowMemoryGoHomeTimeoutValue]**](APIConfigLowMemoryGoHomeTimeoutValue.md) |  | [optional] 
 **max_user_emoji** | **int** | The maximum number of custom emoji each user may have at a given time. | [default to 18]
 **max_user_stickers** | **int** | The maximum number of custom stickers each user may have at a given time. | [default to 18]
 **maximum_unity_version_for_uploads** | **str** |  | [optional] 
@@ -118,11 +118,11 @@ Name | Type | Description | Notes
 **profile_defaults** | [**APIConfigProfileDefaults**](APIConfigProfileDefaults.md) |  | [optional] 
 **prop_component_list** | **list[str]** | SDK3 component type names. | [optional] 
 **public_key** | **str** | Public key, hex encoded | 
-**quest_minimum_low_memory_threshold** | **dict(str, int)** |  | [optional] 
-**report_categories** | [**dict(str, ReportCategory)**](ReportCategory.md) |  | 
+**quest_minimum_low_memory_threshold** | **dict[str, int]** |  | [optional] 
+**report_categories** | [**dict[str, ReportCategory]**](ReportCategory.md) |  | 
 **report_form_url** | **str** | URL to the report form | [default to 'https://help.vrchat.com/hc/en-us/requests/new?ticket_form_id=1500000182242&tf_360056455174=user_report&tf_360057451993={userId}&tf_1500001445142={reportedId}&tf_subject={reason} {category} By {contentType} {reportedName}&tf_description={description}']
-**report_options** | **dict(str, dict)** |  | 
-**report_reasons** | [**dict(str, ReportReason)**](ReportReason.md) |  | 
+**report_options** | **dict[str, dict]** |  | 
+**report_reasons** | [**dict[str, ReportReason]**](ReportReason.md) |  | 
 **require_age_verification_beta_tag** | **bool** |  | 
 **sdk_developer_faq_url** | **str** | Link to the developer FAQ | 
 **sdk_discord_url** | **str** | Link to the official VRChat Discord | 

@@ -637,8 +637,6 @@ class ProductPurchase(object):
         :param listing_image_id: The listing_image_id of this ProductPurchase.  # noqa: E501
         :type listing_image_id: str
         """
-        if self.local_vars_configuration.client_side_validation and listing_image_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `listing_image_id`, must not be `None`")  # noqa: E501
 
         self._listing_image_id = listing_image_id
 

@@ -5,7 +5,7 @@ An event whose `eventType` has no schema of its own.
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**data** | **dict(str, object)** |  | 
+**data** | **dict[str, object]** |  | 
 **event_type** | **str** | The type of event that occurred. | 
 **target_id** | **str** |  | 
 **actor_display_name** | **str** | The display name of the user who performed the action. | 

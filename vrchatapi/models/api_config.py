@@ -130,8 +130,8 @@ class APIConfig(object):
         'ios_app_version': 'list[str]',
         'ios_version': 'APIConfigIOSVersion',
         'jobs_email': 'str',
-        'loading_screen_weights': 'dict(str, APIConfigLoadingScreenWeights)',
-        'low_memory_go_home_timeout': 'dict(str, APIConfigLowMemoryGoHomeTimeoutValue)',
+        'loading_screen_weights': 'dict[str, APIConfigLoadingScreenWeights]',
+        'low_memory_go_home_timeout': 'dict[str, APIConfigLowMemoryGoHomeTimeoutValue]',
         'max_user_emoji': 'int',
         'max_user_stickers': 'int',
         'maximum_unity_version_for_uploads': 'str',
@@ -149,11 +149,11 @@ class APIConfig(object):
         'profile_defaults': 'APIConfigProfileDefaults',
         'prop_component_list': 'list[str]',
         'public_key': 'str',
-        'quest_minimum_low_memory_threshold': 'dict(str, int)',
-        'report_categories': 'dict(str, ReportCategory)',
+        'quest_minimum_low_memory_threshold': 'dict[str, int]',
+        'report_categories': 'dict[str, ReportCategory]',
         'report_form_url': 'str',
-        'report_options': 'dict(str, dict)',
-        'report_reasons': 'dict(str, ReportReason)',
+        'report_options': 'dict[str, dict]',
+        'report_reasons': 'dict[str, ReportReason]',
         'require_age_verification_beta_tag': 'bool',
         'sdk_developer_faq_url': 'str',
         'sdk_discord_url': 'str',
@@ -2966,7 +2966,7 @@ class APIConfig(object):
 
 
         :return: The loading_screen_weights of this APIConfig.  # noqa: E501
-        :rtype: dict(str, APIConfigLoadingScreenWeights)
+        :rtype: dict[str, APIConfigLoadingScreenWeights]
         """
         return self._loading_screen_weights
 
@@ -2976,7 +2976,7 @@ class APIConfig(object):
 
 
         :param loading_screen_weights: The loading_screen_weights of this APIConfig.  # noqa: E501
-        :type loading_screen_weights: dict(str, APIConfigLoadingScreenWeights)
+        :type loading_screen_weights: dict[str, APIConfigLoadingScreenWeights]
         """
 
         self._loading_screen_weights = loading_screen_weights
@@ -2987,7 +2987,7 @@ class APIConfig(object):
 
 
         :return: The low_memory_go_home_timeout of this APIConfig.  # noqa: E501
-        :rtype: dict(str, APIConfigLowMemoryGoHomeTimeoutValue)
+        :rtype: dict[str, APIConfigLowMemoryGoHomeTimeoutValue]
         """
         return self._low_memory_go_home_timeout
 
@@ -2997,7 +2997,7 @@ class APIConfig(object):
 
 
         :param low_memory_go_home_timeout: The low_memory_go_home_timeout of this APIConfig.  # noqa: E501
-        :type low_memory_go_home_timeout: dict(str, APIConfigLowMemoryGoHomeTimeoutValue)
+        :type low_memory_go_home_timeout: dict[str, APIConfigLowMemoryGoHomeTimeoutValue]
         """
 
         self._low_memory_go_home_timeout = low_memory_go_home_timeout
@@ -3427,7 +3427,7 @@ class APIConfig(object):
 
 
         :return: The quest_minimum_low_memory_threshold of this APIConfig.  # noqa: E501
-        :rtype: dict(str, int)
+        :rtype: dict[str, int]
         """
         return self._quest_minimum_low_memory_threshold
 
@@ -3437,7 +3437,7 @@ class APIConfig(object):
 
 
         :param quest_minimum_low_memory_threshold: The quest_minimum_low_memory_threshold of this APIConfig.  # noqa: E501
-        :type quest_minimum_low_memory_threshold: dict(str, int)
+        :type quest_minimum_low_memory_threshold: dict[str, int]
         """
 
         self._quest_minimum_low_memory_threshold = quest_minimum_low_memory_threshold
@@ -3448,7 +3448,7 @@ class APIConfig(object):
 
 
         :return: The report_categories of this APIConfig.  # noqa: E501
-        :rtype: dict(str, ReportCategory)
+        :rtype: dict[str, ReportCategory]
         """
         return self._report_categories
 
@@ -3458,7 +3458,7 @@ class APIConfig(object):
 
 
         :param report_categories: The report_categories of this APIConfig.  # noqa: E501
-        :type report_categories: dict(str, ReportCategory)
+        :type report_categories: dict[str, ReportCategory]
         """
         if self.local_vars_configuration.client_side_validation and report_categories is None:  # noqa: E501
             raise ValueError("Invalid value for `report_categories`, must not be `None`")  # noqa: E501
@@ -3496,7 +3496,7 @@ class APIConfig(object):
 
 
         :return: The report_options of this APIConfig.  # noqa: E501
-        :rtype: dict(str, dict)
+        :rtype: dict[str, dict]
         """
         return self._report_options
 
@@ -3506,7 +3506,7 @@ class APIConfig(object):
 
 
         :param report_options: The report_options of this APIConfig.  # noqa: E501
-        :type report_options: dict(str, dict)
+        :type report_options: dict[str, dict]
         """
         if self.local_vars_configuration.client_side_validation and report_options is None:  # noqa: E501
             raise ValueError("Invalid value for `report_options`, must not be `None`")  # noqa: E501
@@ -3519,7 +3519,7 @@ class APIConfig(object):
 
 
         :return: The report_reasons of this APIConfig.  # noqa: E501
-        :rtype: dict(str, ReportReason)
+        :rtype: dict[str, ReportReason]
         """
         return self._report_reasons
 
@@ -3529,7 +3529,7 @@ class APIConfig(object):
 
 
         :param report_reasons: The report_reasons of this APIConfig.  # noqa: E501
-        :type report_reasons: dict(str, ReportReason)
+        :type report_reasons: dict[str, ReportReason]
         """
         if self.local_vars_configuration.client_side_validation and report_reasons is None:  # noqa: E501
             raise ValueError("Invalid value for `report_reasons`, must not be `None`")  # noqa: E501

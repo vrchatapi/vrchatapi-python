@@ -42,10 +42,10 @@ class InfoPushDataContentSourceInstanceDiscover(object):
         'params': 'InfoPushDataContentSourceInstanceDiscoverParams',
         'response_type': 'str',
         'results_field': 'str',
-        'computed_params': 'dict(str, str)',
+        'computed_params': 'dict[str, str]',
         'method': 'str',
         'pagination': 'InfoPushDataContentSourcePagination',
-        'param_modifiability': 'dict(str, object)',
+        'param_modifiability': 'dict[str, object]',
         'schema_version': 'int'
     }
 
@@ -262,7 +262,7 @@ class InfoPushDataContentSourceInstanceDiscover(object):
 
 
         :return: The computed_params of this InfoPushDataContentSourceInstanceDiscover.  # noqa: E501
-        :rtype: dict(str, str)
+        :rtype: dict[str, str]
         """
         return self._computed_params
 
@@ -272,7 +272,7 @@ class InfoPushDataContentSourceInstanceDiscover(object):
 
 
         :param computed_params: The computed_params of this InfoPushDataContentSourceInstanceDiscover.  # noqa: E501
-        :type computed_params: dict(str, str)
+        :type computed_params: dict[str, str]
         """
         if self.local_vars_configuration.client_side_validation and computed_params is None:  # noqa: E501
             raise ValueError("Invalid value for `computed_params`, must not be `None`")  # noqa: E501
@@ -320,8 +320,6 @@ class InfoPushDataContentSourceInstanceDiscover(object):
         :param pagination: The pagination of this InfoPushDataContentSourceInstanceDiscover.  # noqa: E501
         :type pagination: InfoPushDataContentSourcePagination
         """
-        if self.local_vars_configuration.client_side_validation and pagination is None:  # noqa: E501
-            raise ValueError("Invalid value for `pagination`, must not be `None`")  # noqa: E501
 
         self._pagination = pagination
 
@@ -331,7 +329,7 @@ class InfoPushDataContentSourceInstanceDiscover(object):
 
 
         :return: The param_modifiability of this InfoPushDataContentSourceInstanceDiscover.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._param_modifiability
 
@@ -341,7 +339,7 @@ class InfoPushDataContentSourceInstanceDiscover(object):
 
 
         :param param_modifiability: The param_modifiability of this InfoPushDataContentSourceInstanceDiscover.  # noqa: E501
-        :type param_modifiability: dict(str, object)
+        :type param_modifiability: dict[str, object]
         """
         if self.local_vars_configuration.client_side_validation and param_modifiability is None:  # noqa: E501
             raise ValueError("Invalid value for `param_modifiability`, must not be `None`")  # noqa: E501

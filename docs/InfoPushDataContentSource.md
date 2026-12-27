@@ -5,10 +5,10 @@ A ready-made request to an API route whose results the client shows. The fields 
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**computed_params** | **dict(str, str)** |  | 
+**computed_params** | **dict[str, str]** |  | 
 **method** | **str** |  | 
 **pagination** | [**InfoPushDataContentSourcePagination**](InfoPushDataContentSourcePagination.md) |  | 
-**param_modifiability** | **dict(str, object)** |  | 
+**param_modifiability** | **dict[str, object]** |  | 
 **schema_version** | **int** |  | 
 **endpoint** | **str** |  | 
 **kind** | **str** |  | 

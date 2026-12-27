@@ -57,8 +57,7 @@ class ProductListingAttributionCreator(object):
 
         if custom_name is not None:
             self.custom_name = custom_name
-        if user_id is not None:
-            self.user_id = user_id
+        self.user_id = user_id
 
     @property
     def custom_name(self):

@@ -204,8 +204,7 @@ class Group(object):
             self.member_count_synced_at = member_count_synced_at
         if membership_status is not None:
             self.membership_status = membership_status
-        if my_member is not None:
-            self.my_member = my_member
+        self.my_member = my_member
         if name is not None:
             self.name = name
         if nameplate_anchor is not None:
@@ -222,12 +221,10 @@ class Group(object):
         self.rules = rules
         if short_code is not None:
             self.short_code = short_code
-        if store_id is not None:
-            self.store_id = store_id
+        self.store_id = store_id
         if tags is not None:
             self.tags = tags
-        if transfer_target_id is not None:
-            self.transfer_target_id = transfer_target_id
+        self.transfer_target_id = transfer_target_id
         if updated_at is not None:
             self.updated_at = updated_at
 

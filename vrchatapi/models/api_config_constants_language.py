@@ -36,7 +36,7 @@ class APIConfigConstantsLanguage(object):
                             and the value is json key in definition.
     """
     openapi_types = {
-        'spoken_language_options': 'dict(str, str)'
+        'spoken_language_options': 'dict[str, str]'
     }
 
     attribute_map = {
@@ -61,7 +61,7 @@ class APIConfigConstantsLanguage(object):
 
 
         :return: The spoken_language_options of this APIConfigConstantsLanguage.  # noqa: E501
-        :rtype: dict(str, str)
+        :rtype: dict[str, str]
         """
         return self._spoken_language_options
 
@@ -71,7 +71,7 @@ class APIConfigConstantsLanguage(object):
 
 
         :param spoken_language_options: The spoken_language_options of this APIConfigConstantsLanguage.  # noqa: E501
-        :type spoken_language_options: dict(str, str)
+        :type spoken_language_options: dict[str, str]
         """
 
         self._spoken_language_options = spoken_language_options

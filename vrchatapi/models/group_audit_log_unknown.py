@@ -36,7 +36,7 @@ class GroupAuditLogUnknown(object):
                             and the value is json key in definition.
     """
     openapi_types = {
-        'data': 'dict(str, object)',
+        'data': 'dict[str, object]',
         'event_type': 'str',
         'target_id': 'str',
         'actor_display_name': 'str',
@@ -92,7 +92,7 @@ class GroupAuditLogUnknown(object):
 
 
         :return: The data of this GroupAuditLogUnknown.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._data
 
@@ -102,7 +102,7 @@ class GroupAuditLogUnknown(object):
 
 
         :param data: The data of this GroupAuditLogUnknown.  # noqa: E501
-        :type data: dict(str, object)
+        :type data: dict[str, object]
         """
         if self.local_vars_configuration.client_side_validation and data is None:  # noqa: E501
             raise ValueError("Invalid value for `data`, must not be `None`")  # noqa: E501

@@ -40,7 +40,7 @@ class InventoryItem(object):
         'attribution': 'GlobalInventoryItemAttribution',
         'collections': 'list[str]',
         'created_at': 'datetime',
-        'default_attributes': 'dict(str, InventoryDefaultAttributesValue)',
+        'default_attributes': 'dict[str, InventoryDefaultAttributesValue]',
         'description': 'str',
         'equip_slot': 'str',
         'equip_slots': 'list[str]',
@@ -53,7 +53,7 @@ class InventoryItem(object):
         'is_seen': 'bool',
         'item_type': 'str',
         'item_type_label': 'str',
-        'last_equipped': 'dict(str, object)',
+        'last_equipped': 'dict[str, object]',
         'last_equipped_at': 'datetime',
         'metadata': 'InventoryMetadata',
         'name': 'str',
@@ -138,8 +138,7 @@ class InventoryItem(object):
 
         if acquisition is not None:
             self.acquisition = acquisition
-        if attribution is not None:
-            self.attribution = attribution
+        self.attribution = attribution
         self.collections = collections
         self.created_at = created_at
         self.default_attributes = default_attributes
@@ -265,7 +264,7 @@ class InventoryItem(object):
 
 
         :return: The default_attributes of this InventoryItem.  # noqa: E501
-        :rtype: dict(str, InventoryDefaultAttributesValue)
+        :rtype: dict[str, InventoryDefaultAttributesValue]
         """
         return self._default_attributes
 
@@ -275,7 +274,7 @@ class InventoryItem(object):
 
 
         :param default_attributes: The default_attributes of this InventoryItem.  # noqa: E501
-        :type default_attributes: dict(str, InventoryDefaultAttributesValue)
+        :type default_attributes: dict[str, InventoryDefaultAttributesValue]
         """
         if self.local_vars_configuration.client_side_validation and default_attributes is None:  # noqa: E501
             raise ValueError("Invalid value for `default_attributes`, must not be `None`")  # noqa: E501
@@ -560,7 +559,7 @@ class InventoryItem(object):
 
 
         :return: The last_equipped of this InventoryItem.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._last_equipped
 
@@ -570,7 +569,7 @@ class InventoryItem(object):
 
 
         :param last_equipped: The last_equipped of this InventoryItem.  # noqa: E501
-        :type last_equipped: dict(str, object)
+        :type last_equipped: dict[str, object]
         """
 
         self._last_equipped = last_equipped

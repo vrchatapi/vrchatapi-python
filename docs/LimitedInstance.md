@@ -22,7 +22,7 @@ Name | Type | Description | Notes
 **has_capacity_for_you** | **bool** |  | [optional] 
 **id** | **str** | InstanceID can be \&quot;offline\&quot; on User profiles if you are not friends with that user and \&quot;private\&quot; if you are friends and user is in private instance. | 
 **instance_id** | **str** | InstanceID can be \&quot;offline\&quot; on User profiles if you are not friends with that user and \&quot;private\&quot; if you are friends and user is in private instance. | 
-**language_ratio** | **dict(str, object)** |  | 
+**language_ratio** | **dict[str, object]** |  | 
 **languages** | **list[str]** | The keys of languageRatio, ordered by their share of the instance. | 
 **languages_iso639** | **list[str]** |  | 
 **location** | **str** | Represents a unique location, consisting of a world identifier and an instance identifier, or \&quot;offline\&quot; if the user is not on your friends list. | 

@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **attribution** | [**GlobalInventoryItemAttribution**](GlobalInventoryItemAttribution.md) |  | [optional] 
 **collections** | **list[str]** |  | 
 **created_at** | **datetime** |  | 
-**default_attributes** | [**dict(str, InventoryDefaultAttributesValue)**](InventoryDefaultAttributesValue.md) |  | 
+**default_attributes** | [**dict[str, InventoryDefaultAttributesValue]**](InventoryDefaultAttributesValue.md) |  | 
 **description** | **str** |  | 
 **equip_slot** | **str** |  | [optional] [default to '']
 **equip_slots** | **list[str]** |  | [optional] 
@@ -21,7 +21,7 @@ Name | Type | Description | Notes
 **is_seen** | **bool** |  | 
 **item_type** | **str** |  | [default to 'bundle']
 **item_type_label** | **str** |  | 
-**last_equipped** | **dict(str, object)** |  | [optional] 
+**last_equipped** | **dict[str, object]** |  | [optional] 
 **last_equipped_at** | **datetime** |  | [optional] 
 **metadata** | [**InventoryMetadata**](InventoryMetadata.md) |  | 
 **name** | **str** |  | 

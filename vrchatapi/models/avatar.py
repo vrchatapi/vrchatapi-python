@@ -39,7 +39,7 @@ class Avatar(object):
         'acknowledgements': 'str',
         'active_asset_review_id': 'str',
         'asset_url': 'str',
-        'asset_url_object': 'dict(str, object)',
+        'asset_url_object': 'dict[str, object]',
         'attribution': 'object',
         'author_id': 'str',
         'author_name': 'str',
@@ -265,7 +265,7 @@ class Avatar(object):
 
 
         :return: The asset_url_object of this Avatar.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._asset_url_object
 
@@ -275,7 +275,7 @@ class Avatar(object):
 
 
         :param asset_url_object: The asset_url_object of this Avatar.  # noqa: E501
-        :type asset_url_object: dict(str, object)
+        :type asset_url_object: dict[str, object]
         """
 
         self._asset_url_object = asset_url_object

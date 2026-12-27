@@ -307,8 +307,7 @@ class GroupAuditLogData(object):
             self.owner_id = owner_id
         if platforms is not None:
             self.platforms = platforms
-        if recurrence is not None:
-            self.recurrence = recurrence
+        self.recurrence = recurrence
         self.role_ids = role_ids
         self.series_id = series_id
         self.short_code = short_code
@@ -344,8 +343,7 @@ class GroupAuditLogData(object):
             self.message = message
         if group_access_type is not None:
             self.group_access_type = group_access_type
-        if calendar_entry_id is not None:
-            self.calendar_entry_id = calendar_entry_id
+        self.calendar_entry_id = calendar_entry_id
         if location is not None:
             self.location = location
         if role_id is not None:

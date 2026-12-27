@@ -103,8 +103,6 @@ class GroupNameplate(object):
         :param nameplate_id: The nameplate_id of this GroupNameplate.  # noqa: E501
         :type nameplate_id: str
         """
-        if self.local_vars_configuration.client_side_validation and nameplate_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `nameplate_id`, must not be `None`")  # noqa: E501
 
         self._nameplate_id = nameplate_id
 

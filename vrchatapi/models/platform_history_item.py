@@ -60,8 +60,7 @@ class PlatformHistoryItem(object):
 
         if is_mobile is not None:
             self.is_mobile = is_mobile
-        if platform is not None:
-            self.platform = platform
+        self.platform = platform
         if recorded is not None:
             self.recorded = recorded
 

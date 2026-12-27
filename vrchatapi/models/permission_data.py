@@ -38,8 +38,8 @@ class PermissionData(object):
     openapi_types = {
         'badges': 'list[str]',
         'max': 'int',
-        'max_favorite_groups': 'dict(str, int)',
-        'max_favorites_per_group': 'dict(str, int)',
+        'max_favorite_groups': 'dict[str, int]',
+        'max_favorites_per_group': 'dict[str, int]',
         'tags': 'list[str]'
     }
 
@@ -127,7 +127,7 @@ class PermissionData(object):
 
 
         :return: The max_favorite_groups of this PermissionData.  # noqa: E501
-        :rtype: dict(str, int)
+        :rtype: dict[str, int]
         """
         return self._max_favorite_groups
 
@@ -137,7 +137,7 @@ class PermissionData(object):
 
 
         :param max_favorite_groups: The max_favorite_groups of this PermissionData.  # noqa: E501
-        :type max_favorite_groups: dict(str, int)
+        :type max_favorite_groups: dict[str, int]
         """
 
         self._max_favorite_groups = max_favorite_groups
@@ -148,7 +148,7 @@ class PermissionData(object):
 
 
         :return: The max_favorites_per_group of this PermissionData.  # noqa: E501
-        :rtype: dict(str, int)
+        :rtype: dict[str, int]
         """
         return self._max_favorites_per_group
 
@@ -158,7 +158,7 @@ class PermissionData(object):
 
 
         :param max_favorites_per_group: The max_favorites_per_group of this PermissionData.  # noqa: E501
-        :type max_favorites_per_group: dict(str, int)
+        :type max_favorites_per_group: dict[str, int]
         """
 
         self._max_favorites_per_group = max_favorites_per_group

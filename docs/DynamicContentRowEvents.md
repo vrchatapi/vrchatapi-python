@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **minimum_interest_count** | **int** |  | 
 **minimum_remaining_minutes** | **int** |  | 
 **non_featured_results** | **str** |  | 
-**params** | **dict(str, object)** |  | 
+**params** | **dict[str, object]** |  | 
 **personalized_results** | **str** |  | 
 **scope** | **str** |  | 
 **tags** | **list[str]** |  | [optional] 

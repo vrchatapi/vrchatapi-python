@@ -60,8 +60,7 @@ class InfoPushBannerData(object):
 
         self.image_url = image_url
         self.name = name
-        if on_pressed is not None:
-            self.on_pressed = on_pressed
+        self.on_pressed = on_pressed
 
     @property
     def image_url(self):

@@ -574,8 +574,6 @@ class GroupAuditLogDataGroupCalendarEventDelete(object):
         :param recurrence: The recurrence of this GroupAuditLogDataGroupCalendarEventDelete.  # noqa: E501
         :type recurrence: CalendarEventRecurrence
         """
-        if self.local_vars_configuration.client_side_validation and recurrence is None:  # noqa: E501
-            raise ValueError("Invalid value for `recurrence`, must not be `None`")  # noqa: E501
 
         self._recurrence = recurrence
 
@@ -814,8 +812,6 @@ class GroupAuditLogDataGroupCalendarEventDelete(object):
         :param image_id: The image_id of this GroupAuditLogDataGroupCalendarEventDelete.  # noqa: E501
         :type image_id: str
         """
-        if self.local_vars_configuration.client_side_validation and image_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `image_id`, must not be `None`")  # noqa: E501
 
         self._image_id = image_id
 

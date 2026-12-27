@@ -38,7 +38,7 @@ class WorldSlimInstance(object):
     openapi_types = {
         'game_server_version': 'object',
         'instance_id': 'str',
-        'language_ratio': 'dict(str, object)',
+        'language_ratio': 'dict[str, object]',
         'n_users': 'int'
     }
 
@@ -120,7 +120,7 @@ class WorldSlimInstance(object):
 
 
         :return: The language_ratio of this WorldSlimInstance.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._language_ratio
 
@@ -130,7 +130,7 @@ class WorldSlimInstance(object):
 
 
         :param language_ratio: The language_ratio of this WorldSlimInstance.  # noqa: E501
-        :type language_ratio: dict(str, object)
+        :type language_ratio: dict[str, object]
         """
         if self.local_vars_configuration.client_side_validation and language_ratio is None:  # noqa: E501
             raise ValueError("Invalid value for `language_ratio`, must not be `None`")  # noqa: E501

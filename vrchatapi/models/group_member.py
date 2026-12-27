@@ -126,8 +126,7 @@ class GroupMember(object):
         if membership_status is not None:
             self.membership_status = membership_status
         self.role_ids = role_ids
-        if user is not None:
-            self.user = user
+        self.user = user
         self.user_id = user_id
         if visibility is not None:
             self.visibility = visibility

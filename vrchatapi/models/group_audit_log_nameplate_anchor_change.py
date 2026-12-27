@@ -76,8 +76,6 @@ class GroupAuditLogNameplateAnchorChange(object):
         :param new: The new of this GroupAuditLogNameplateAnchorChange.  # noqa: E501
         :type new: GroupNameplateAnchor
         """
-        if self.local_vars_configuration.client_side_validation and new is None:  # noqa: E501
-            raise ValueError("Invalid value for `new`, must not be `None`")  # noqa: E501
 
         self._new = new
 
@@ -99,8 +97,6 @@ class GroupAuditLogNameplateAnchorChange(object):
         :param old: The old of this GroupAuditLogNameplateAnchorChange.  # noqa: E501
         :type old: GroupNameplateAnchor
         """
-        if self.local_vars_configuration.client_side_validation and old is None:  # noqa: E501
-            raise ValueError("Invalid value for `old`, must not be `None`")  # noqa: E501
 
         self._old = old
 

@@ -114,8 +114,6 @@ class ProductListingVariant(object):
         :param listing_variant_id: The listing_variant_id of this ProductListingVariant.  # noqa: E501
         :type listing_variant_id: str
         """
-        if self.local_vars_configuration.client_side_validation and listing_variant_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `listing_variant_id`, must not be `None`")  # noqa: E501
 
         self._listing_variant_id = listing_variant_id
 

@@ -54,7 +54,7 @@ class LimitedInstance(object):
         'has_capacity_for_you': 'bool',
         'id': 'str',
         'instance_id': 'str',
-        'language_ratio': 'dict(str, object)',
+        'language_ratio': 'dict[str, object]',
         'languages': 'list[str]',
         'languages_iso639': 'list[str]',
         'location': 'str',
@@ -291,8 +291,6 @@ class LimitedInstance(object):
         :param calendar_entry_id: The calendar_entry_id of this LimitedInstance.  # noqa: E501
         :type calendar_entry_id: str
         """
-        if self.local_vars_configuration.client_side_validation and calendar_entry_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `calendar_entry_id`, must not be `None`")  # noqa: E501
 
         self._calendar_entry_id = calendar_entry_id
 
@@ -340,8 +338,6 @@ class LimitedInstance(object):
         :param category_id: The category_id of this LimitedInstance.  # noqa: E501
         :type category_id: str
         """
-        if self.local_vars_configuration.client_side_validation and category_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `category_id`, must not be `None`")  # noqa: E501
 
         self._category_id = category_id
 
@@ -453,8 +449,6 @@ class LimitedInstance(object):
         :param display_vibe_id: The display_vibe_id of this LimitedInstance.  # noqa: E501
         :type display_vibe_id: str
         """
-        if self.local_vars_configuration.client_side_validation and display_vibe_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `display_vibe_id`, must not be `None`")  # noqa: E501
 
         self._display_vibe_id = display_vibe_id
 
@@ -650,7 +644,7 @@ class LimitedInstance(object):
 
 
         :return: The language_ratio of this LimitedInstance.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._language_ratio
 
@@ -660,7 +654,7 @@ class LimitedInstance(object):
 
 
         :param language_ratio: The language_ratio of this LimitedInstance.  # noqa: E501
-        :type language_ratio: dict(str, object)
+        :type language_ratio: dict[str, object]
         """
         if self.local_vars_configuration.client_side_validation and language_ratio is None:  # noqa: E501
             raise ValueError("Invalid value for `language_ratio`, must not be `None`")  # noqa: E501

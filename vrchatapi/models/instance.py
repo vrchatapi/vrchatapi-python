@@ -66,7 +66,7 @@ class Instance(object):
         'id': 'str',
         'instance_id': 'str',
         'instance_persistence_enabled': 'bool',
-        'language_ratio': 'dict(str, object)',
+        'language_ratio': 'dict[str, object]',
         'languages': 'list[str]',
         'languages_iso639': 'list[str]',
         'location': 'str',
@@ -238,24 +238,20 @@ class Instance(object):
             self.can_request_invite = can_request_invite
         if capacity is not None:
             self.capacity = capacity
-        if category_id is not None:
-            self.category_id = category_id
+        self.category_id = category_id
         self.client_number = client_number
         self.closed_at = closed_at
         if content_settings is not None:
             self.content_settings = content_settings
         if creation_languages is not None:
             self.creation_languages = creation_languages
-        if creator_id is not None:
-            self.creator_id = creator_id
+        self.creator_id = creator_id
         self.description = description
         if disabled_prop_abilities is not None:
             self.disabled_prop_abilities = disabled_prop_abilities
         self.display_name = display_name
-        if display_vibe_id is not None:
-            self.display_vibe_id = display_vibe_id
-        if dominant_language is not None:
-            self.dominant_language = dominant_language
+        self.display_vibe_id = display_vibe_id
+        self.dominant_language = dominant_language
         if friend_icons is not None:
             self.friend_icons = friend_icons
         if friend_occupants is not None:
@@ -988,7 +984,7 @@ class Instance(object):
 
 
         :return: The language_ratio of this Instance.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._language_ratio
 
@@ -998,7 +994,7 @@ class Instance(object):
 
 
         :param language_ratio: The language_ratio of this Instance.  # noqa: E501
-        :type language_ratio: dict(str, object)
+        :type language_ratio: dict[str, object]
         """
 
         self._language_ratio = language_ratio

@@ -2814,7 +2814,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_group_role_templates**
-> dict(str, GroupRoleTemplateValues) get_group_role_templates()
+> dict[str, GroupRoleTemplateValues] get_group_role_templates()
 
 Get Group Role Templates
 
@@ -2864,7 +2864,7 @@ This endpoint does not need any parameter.
 
 ### Return type
 
-[**dict(str, GroupRoleTemplateValues)**](GroupRoleTemplateValues.md)
+[**dict[str, GroupRoleTemplateValues]**](GroupRoleTemplateValues.md)
 
 ### Authorization
 

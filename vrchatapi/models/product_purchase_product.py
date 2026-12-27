@@ -69,12 +69,10 @@ class ProductPurchaseProduct(object):
 
         self.display_name = display_name
         self.id = id
-        if image_id is not None:
-            self.image_id = image_id
+        self.image_id = image_id
         if item_type is not None:
             self.item_type = item_type
-        if license_id is not None:
-            self.license_id = license_id
+        self.license_id = license_id
         self.product_type = product_type
 
     @property

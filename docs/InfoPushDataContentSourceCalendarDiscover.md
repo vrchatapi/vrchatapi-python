@@ -9,10 +9,10 @@ Name | Type | Description | Notes
 **params** | [**InfoPushDataContentSourceCalendarDiscoverParams**](InfoPushDataContentSourceCalendarDiscoverParams.md) |  | 
 **response_type** | **str** |  | 
 **results_field** | **str** |  | 
-**computed_params** | **dict(str, str)** |  | 
+**computed_params** | **dict[str, str]** |  | 
 **method** | **str** |  | 
 **pagination** | [**InfoPushDataContentSourcePagination**](InfoPushDataContentSourcePagination.md) |  | 
-**param_modifiability** | **dict(str, object)** |  | 
+**param_modifiability** | **dict[str, object]** |  | 
 **schema_version** | **int** |  | 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

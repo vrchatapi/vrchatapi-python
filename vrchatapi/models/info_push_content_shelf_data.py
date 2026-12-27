@@ -171,8 +171,6 @@ class InfoPushContentShelfData(object):
         :param on_pressed: The on_pressed of this InfoPushContentShelfData.  # noqa: E501
         :type on_pressed: InfoPushDataClickable
         """
-        if self.local_vars_configuration.client_side_validation and on_pressed is None:  # noqa: E501
-            raise ValueError("Invalid value for `on_pressed`, must not be `None`")  # noqa: E501
 
         self._on_pressed = on_pressed
 

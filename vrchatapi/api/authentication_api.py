@@ -1946,7 +1946,7 @@ class AuthenticationApi(object):
             ['application/json'])  # noqa: E501
 
         # Authentication setting
-        auth_settings = ['authCookie', 'authHeader', 'twoFactorAuthCookie']  # noqa: E501
+        auth_settings = ['authHeader', 'twoFactorAuthCookie', 'authCookie']  # noqa: E501
 
         response_types_map = {
             200: "CurrentUserLoginResponse",

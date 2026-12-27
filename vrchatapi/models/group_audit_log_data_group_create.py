@@ -127,8 +127,6 @@ class GroupAuditLogDataGroupCreate(object):
         :param banner_id: The banner_id of this GroupAuditLogDataGroupCreate.  # noqa: E501
         :type banner_id: str
         """
-        if self.local_vars_configuration.client_side_validation and banner_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `banner_id`, must not be `None`")  # noqa: E501
 
         self._banner_id = banner_id
 
@@ -238,8 +236,6 @@ class GroupAuditLogDataGroupCreate(object):
         :param icon_id: The icon_id of this GroupAuditLogDataGroupCreate.  # noqa: E501
         :type icon_id: str
         """
-        if self.local_vars_configuration.client_side_validation and icon_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `icon_id`, must not be `None`")  # noqa: E501
 
         self._icon_id = icon_id
 

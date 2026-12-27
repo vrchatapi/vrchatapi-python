@@ -91,8 +91,7 @@ class File(object):
         self._versions = None
         self.discriminator = None
 
-        if animation_style is not None:
-            self.animation_style = animation_style
+        self.animation_style = animation_style
         self.extension = extension
         if frames is not None:
             self.frames = frames

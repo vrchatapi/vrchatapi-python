@@ -2526,7 +2526,7 @@ class UsersApi(object):
         :return: Returns the result object.
                  If the method is called asynchronously,
                  returns the request thread.
-        :rtype: dict(str, list[GroupPermissions])
+        :rtype: dict[str, list[GroupPermissions]]
         """
         kwargs['_return_http_data_only'] = True
         return self.get_user_all_group_permissions_with_http_info(user_id, **kwargs)  # noqa: E501
@@ -2566,7 +2566,7 @@ class UsersApi(object):
         :return: Returns the result object.
                  If the method is called asynchronously,
                  returns the request thread.
-        :rtype: tuple(dict(str, list[GroupPermissions]), status_code(int), headers(HTTPHeaderDict))
+        :rtype: tuple(dict[str, list[GroupPermissions]], status_code(int), headers(HTTPHeaderDict))
         """
 
         local_var_params = locals()
@@ -2623,7 +2623,7 @@ class UsersApi(object):
         auth_settings = ['authCookie']  # noqa: E501
 
         response_types_map = {
-            200: "dict(str, list[GroupPermissions])",
+            200: "dict[str, list[GroupPermissions]]",
             401: "Error",
         }
 

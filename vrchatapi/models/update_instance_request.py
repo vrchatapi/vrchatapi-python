@@ -55,8 +55,7 @@ class UpdateInstanceRequest(object):
         self._display_name = None
         self.discriminator = None
 
-        if calendar_entry_id is not None:
-            self.calendar_entry_id = calendar_entry_id
+        self.calendar_entry_id = calendar_entry_id
         if display_name is not None:
             self.display_name = display_name
 

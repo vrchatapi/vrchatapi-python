@@ -172,8 +172,7 @@ class CalendarEvent(object):
         if host_early_join_minutes is not None:
             self.host_early_join_minutes = host_early_join_minutes
         self.id = id
-        if image_id is not None:
-            self.image_id = image_id
+        self.image_id = image_id
         if image_url is not None:
             self.image_url = image_url
         if interested_friend_count is not None:
@@ -198,11 +197,9 @@ class CalendarEvent(object):
             self.owner_name = owner_name
         if platforms is not None:
             self.platforms = platforms
-        if recurrence is not None:
-            self.recurrence = recurrence
+        self.recurrence = recurrence
         self.role_ids = role_ids
-        if series_id is not None:
-            self.series_id = series_id
+        self.series_id = series_id
         self.starts_at = starts_at
         if tags is not None:
             self.tags = tags

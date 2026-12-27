@@ -40,7 +40,7 @@ class InventoryTemplate(object):
         'author_id': 'str',
         'collections': 'list[str]',
         'created_at': 'datetime',
-        'default_attributes': 'dict(str, object)',
+        'default_attributes': 'dict[str, object]',
         'description': 'str',
         'drop_status': 'str',
         'equip_slots': 'list[str]',
@@ -118,8 +118,7 @@ class InventoryTemplate(object):
         self._validate_user_attributes = None
         self.discriminator = None
 
-        if attribution is not None:
-            self.attribution = attribution
+        self.attribution = attribution
         self.author_id = author_id
         self.collections = collections
         self.created_at = created_at
@@ -248,7 +247,7 @@ class InventoryTemplate(object):
 
 
         :return: The default_attributes of this InventoryTemplate.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._default_attributes
 
@@ -258,7 +257,7 @@ class InventoryTemplate(object):
 
 
         :param default_attributes: The default_attributes of this InventoryTemplate.  # noqa: E501
-        :type default_attributes: dict(str, object)
+        :type default_attributes: dict[str, object]
         """
         if self.local_vars_configuration.client_side_validation and default_attributes is None:  # noqa: E501
             raise ValueError("Invalid value for `default_attributes`, must not be `None`")  # noqa: E501

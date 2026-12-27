@@ -80,8 +80,6 @@ class GroupAuditLogDataGroupInstanceCreate(object):
         :param calendar_entry_id: The calendar_entry_id of this GroupAuditLogDataGroupInstanceCreate.  # noqa: E501
         :type calendar_entry_id: str
         """
-        if self.local_vars_configuration.client_side_validation and calendar_entry_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `calendar_entry_id`, must not be `None`")  # noqa: E501
 
         self._calendar_entry_id = calendar_entry_id
 
@@ -126,8 +124,6 @@ class GroupAuditLogDataGroupInstanceCreate(object):
         :param role_ids: The role_ids of this GroupAuditLogDataGroupInstanceCreate.  # noqa: E501
         :type role_ids: list[str]
         """
-        if self.local_vars_configuration.client_side_validation and role_ids is None:  # noqa: E501
-            raise ValueError("Invalid value for `role_ids`, must not be `None`")  # noqa: E501
 
         self._role_ids = role_ids
 

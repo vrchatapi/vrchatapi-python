@@ -1432,7 +1432,7 @@ class FavoritesApi(object):
         :return: Returns the result object.
                  If the method is called asynchronously,
                  returns the request thread.
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         kwargs['_return_http_data_only'] = True
         return self.update_favorite_group_with_http_info(favorite_group_type, favorite_group_name, user_id, **kwargs)  # noqa: E501
@@ -1476,7 +1476,7 @@ class FavoritesApi(object):
         :return: Returns the result object.
                  If the method is called asynchronously,
                  returns the request thread.
-        :rtype: tuple(dict(str, object), status_code(int), headers(HTTPHeaderDict))
+        :rtype: tuple(dict[str, object], status_code(int), headers(HTTPHeaderDict))
         """
 
         local_var_params = locals()
@@ -1553,7 +1553,7 @@ class FavoritesApi(object):
         auth_settings = ['authCookie']  # noqa: E501
 
         response_types_map = {
-            200: "dict(str, object)",
+            200: "dict[str, object]",
             400: "Error",
         }
 

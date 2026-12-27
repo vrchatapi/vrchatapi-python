@@ -5453,7 +5453,7 @@ class GroupsApi(object):
         :return: Returns the result object.
                  If the method is called asynchronously,
                  returns the request thread.
-        :rtype: dict(str, GroupRoleTemplateValues)
+        :rtype: dict[str, GroupRoleTemplateValues]
         """
         kwargs['_return_http_data_only'] = True
         return self.get_group_role_templates_with_http_info(**kwargs)  # noqa: E501
@@ -5489,7 +5489,7 @@ class GroupsApi(object):
         :return: Returns the result object.
                  If the method is called asynchronously,
                  returns the request thread.
-        :rtype: tuple(dict(str, GroupRoleTemplateValues), status_code(int), headers(HTTPHeaderDict))
+        :rtype: tuple(dict[str, GroupRoleTemplateValues], status_code(int), headers(HTTPHeaderDict))
         """
 
         local_var_params = locals()
@@ -5537,7 +5537,7 @@ class GroupsApi(object):
         auth_settings = ['authCookie']  # noqa: E501
 
         response_types_map = {
-            200: "dict(str, GroupRoleTemplateValues)",
+            200: "dict[str, GroupRoleTemplateValues]",
             401: "Error",
         }
 

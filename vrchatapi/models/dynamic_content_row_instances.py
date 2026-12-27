@@ -40,7 +40,7 @@ class DynamicContentRowInstances(object):
         'min_occupants': 'int',
         'mode': 'InstanceDiscoveryMode',
         'n': 'int',
-        'params': 'dict(str, object)',
+        'params': 'dict[str, object]',
         'region': 'InstanceRegion',
         'type': 'str',
         'world_pool': 'InstanceDiscoveryWorldPool',
@@ -188,7 +188,7 @@ class DynamicContentRowInstances(object):
 
 
         :return: The params of this DynamicContentRowInstances.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._params
 
@@ -198,7 +198,7 @@ class DynamicContentRowInstances(object):
 
 
         :param params: The params of this DynamicContentRowInstances.  # noqa: E501
-        :type params: dict(str, object)
+        :type params: dict[str, object]
         """
         if self.local_vars_configuration.client_side_validation and params is None:  # noqa: E501
             raise ValueError("Invalid value for `params`, must not be `None`")  # noqa: E501
@@ -223,8 +223,6 @@ class DynamicContentRowInstances(object):
         :param region: The region of this DynamicContentRowInstances.  # noqa: E501
         :type region: InstanceRegion
         """
-        if self.local_vars_configuration.client_side_validation and region is None:  # noqa: E501
-            raise ValueError("Invalid value for `region`, must not be `None`")  # noqa: E501
 
         self._region = region
 
@@ -296,11 +294,6 @@ class DynamicContentRowInstances(object):
         :param name: The name of this DynamicContentRowInstances.  # noqa: E501
         :type name: object
         """
-        if self.local_vars_configuration.client_side_validation and name is None:  # noqa: E501
-            raise ValueError("Invalid value for `name`, must not be `None`")  # noqa: E501
-        if (self.local_vars_configuration.client_side_validation and
-                name is not None and len(name) < 1):
-            raise ValueError("Invalid value for `name`, length must be greater than or equal to `1`")  # noqa: E501
 
         self._name = name
 

@@ -78,8 +78,6 @@ class GroupAuditLogUserIdChange(object):
         :param new: The new of this GroupAuditLogUserIdChange.  # noqa: E501
         :type new: str
         """
-        if self.local_vars_configuration.client_side_validation and new is None:  # noqa: E501
-            raise ValueError("Invalid value for `new`, must not be `None`")  # noqa: E501
 
         self._new = new
 
@@ -103,8 +101,6 @@ class GroupAuditLogUserIdChange(object):
         :param old: The old of this GroupAuditLogUserIdChange.  # noqa: E501
         :type old: str
         """
-        if self.local_vars_configuration.client_side_validation and old is None:  # noqa: E501
-            raise ValueError("Invalid value for `old`, must not be `None`")  # noqa: E501
 
         self._old = old
 

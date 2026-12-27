@@ -45,7 +45,7 @@ class Beta(object):
         'last_synchronized_at': 'datetime',
         'type': 'str',
         'updated_at': 'datetime',
-        'user_fields': 'dict(str, BetaUserField)'
+        'user_fields': 'dict[str, BetaUserField]'
     }
 
     attribute_map = {
@@ -301,7 +301,7 @@ class Beta(object):
         The fields a registration must supply, keyed by field name.  # noqa: E501
 
         :return: The user_fields of this Beta.  # noqa: E501
-        :rtype: dict(str, BetaUserField)
+        :rtype: dict[str, BetaUserField]
         """
         return self._user_fields
 
@@ -312,7 +312,7 @@ class Beta(object):
         The fields a registration must supply, keyed by field name.  # noqa: E501
 
         :param user_fields: The user_fields of this Beta.  # noqa: E501
-        :type user_fields: dict(str, BetaUserField)
+        :type user_fields: dict[str, BetaUserField]
         """
         if self.local_vars_configuration.client_side_validation and user_fields is None:  # noqa: E501
             raise ValueError("Invalid value for `user_fields`, must not be `None`")  # noqa: E501

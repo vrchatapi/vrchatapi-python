@@ -41,7 +41,7 @@ class DynamicContentRowEvents(object):
         'minimum_interest_count': 'int',
         'minimum_remaining_minutes': 'int',
         'non_featured_results': 'str',
-        'params': 'dict(str, object)',
+        'params': 'dict[str, object]',
         'personalized_results': 'str',
         'scope': 'str',
         'tags': 'list[str]',
@@ -223,7 +223,7 @@ class DynamicContentRowEvents(object):
 
 
         :return: The params of this DynamicContentRowEvents.  # noqa: E501
-        :rtype: dict(str, object)
+        :rtype: dict[str, object]
         """
         return self._params
 
@@ -233,7 +233,7 @@ class DynamicContentRowEvents(object):
 
 
         :param params: The params of this DynamicContentRowEvents.  # noqa: E501
-        :type params: dict(str, object)
+        :type params: dict[str, object]
         """
         if self.local_vars_configuration.client_side_validation and params is None:  # noqa: E501
             raise ValueError("Invalid value for `params`, must not be `None`")  # noqa: E501
@@ -377,11 +377,6 @@ class DynamicContentRowEvents(object):
         :param name: The name of this DynamicContentRowEvents.  # noqa: E501
         :type name: object
         """
-        if self.local_vars_configuration.client_side_validation and name is None:  # noqa: E501
-            raise ValueError("Invalid value for `name`, must not be `None`")  # noqa: E501
-        if (self.local_vars_configuration.client_side_validation and
-                name is not None and len(name) < 1):
-            raise ValueError("Invalid value for `name`, length must be greater than or equal to `1`")  # noqa: E501
 
         self._name = name
 

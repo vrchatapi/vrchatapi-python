@@ -199,8 +199,7 @@ class ProductListing(object):
         self.display_name = display_name
         self.duration = duration
         self.duration_type = duration_type
-        if group_icon is not None:
-            self.group_icon = group_icon
+        self.group_icon = group_icon
         if group_id is not None:
             self.group_id = group_id
         self.group_name = group_name
@@ -215,8 +214,7 @@ class ProductListing(object):
         if hydrated_products is not None:
             self.hydrated_products = hydrated_products
         self.id = id
-        if image_id is not None:
-            self.image_id = image_id
+        self.image_id = image_id
         self.image_url = image_url
         self.listing_type = listing_type
         if listing_variants is not None:

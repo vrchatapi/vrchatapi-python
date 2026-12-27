@@ -85,17 +85,12 @@ class GroupAnnouncement(object):
         self._visibility = None
         self.discriminator = None
 
-        if author_id is not None:
-            self.author_id = author_id
+        self.author_id = author_id
         self.created_at = created_at
-        if editor_id is not None:
-            self.editor_id = editor_id
-        if group_id is not None:
-            self.group_id = group_id
-        if id is not None:
-            self.id = id
-        if image_id is not None:
-            self.image_id = image_id
+        self.editor_id = editor_id
+        self.group_id = group_id
+        self.id = id
+        self.image_id = image_id
         self.image_url = image_url
         if role_ids is not None:
             self.role_ids = role_ids

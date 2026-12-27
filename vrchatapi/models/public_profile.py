@@ -250,8 +250,7 @@ class PublicProfile(object):
             self.pronouns = pronouns
         if public_worlds is not None:
             self.public_worlds = public_worlds
-        if represented_group is not None:
-            self.represented_group = represented_group
+        self.represented_group = represented_group
         if status is not None:
             self.status = status
         if status_description is not None:

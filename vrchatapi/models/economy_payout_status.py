@@ -74,8 +74,7 @@ class EconomyPayoutStatus(object):
         self.discriminator = None
 
         self.account_id = account_id
-        if active_payout is not None:
-            self.active_payout = active_payout
+        self.active_payout = active_payout
         self.active_payout_cancellable = active_payout_cancellable
         self.active_payout_tilia_amount = active_payout_tilia_amount
         self.earnings_balance = earnings_balance

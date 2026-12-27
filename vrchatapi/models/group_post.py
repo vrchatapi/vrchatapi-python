@@ -89,14 +89,12 @@ class GroupPost(object):
             self.author_id = author_id
         if created_at is not None:
             self.created_at = created_at
-        if editor_id is not None:
-            self.editor_id = editor_id
+        self.editor_id = editor_id
         if group_id is not None:
             self.group_id = group_id
         if id is not None:
             self.id = id
-        if image_id is not None:
-            self.image_id = image_id
+        self.image_id = image_id
         self.image_url = image_url
         if role_ids is not None:
             self.role_ids = role_ids

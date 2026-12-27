@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **min_occupants** | **int** |  | 
 **mode** | [**InstanceDiscoveryMode**](InstanceDiscoveryMode.md) |  | 
 **n** | **int** |  | 
-**params** | **dict(str, object)** |  | 
+**params** | **dict[str, object]** |  | 
 **region** | [**InstanceRegion**](InstanceRegion.md) |  | 
 **type** | **str** |  | 
 **world_pool** | [**InstanceDiscoveryWorldPool**](InstanceDiscoveryWorldPool.md) |  | [optional] 

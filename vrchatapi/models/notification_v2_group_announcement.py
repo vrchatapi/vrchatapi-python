@@ -735,8 +735,6 @@ class NotificationV2GroupAnnouncement(object):
         :param sender_user_id: The sender_user_id of this NotificationV2GroupAnnouncement.  # noqa: E501
         :type sender_user_id: str
         """
-        if self.local_vars_configuration.client_side_validation and sender_user_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `sender_user_id`, must not be `None`")  # noqa: E501
 
         self._sender_user_id = sender_user_id
 

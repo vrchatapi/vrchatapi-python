@@ -171,8 +171,6 @@ class Feedback(object):
         :param content_author_id: The content_author_id of this Feedback.  # noqa: E501
         :type content_author_id: str
         """
-        if self.local_vars_configuration.client_side_validation and content_author_id is None:  # noqa: E501
-            raise ValueError("Invalid value for `content_author_id`, must not be `None`")  # noqa: E501
 
         self._content_author_id = content_author_id
 

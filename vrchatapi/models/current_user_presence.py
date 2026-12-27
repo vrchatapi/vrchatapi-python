@@ -153,18 +153,15 @@ class CurrentUserPresence(object):
         self.is_rejoining = is_rejoining
         if nameplate_effect is not None:
             self.nameplate_effect = nameplate_effect
-        if platform is not None:
-            self.platform = platform
+        self.platform = platform
         if profile_effect is not None:
             self.profile_effect = profile_effect
         self.profile_pic_override = profile_pic_override
         self.status = status
         self.traveling_to_instance = traveling_to_instance
-        if traveling_to_world is not None:
-            self.traveling_to_world = traveling_to_world
+        self.traveling_to_world = traveling_to_world
         self.user_icon = user_icon
-        if world is not None:
-            self.world = world
+        self.world = world
 
     @property
     def avatar_image_url(self):

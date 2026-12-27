@@ -61,8 +61,7 @@ class ProductListingAttribution(object):
         self.collaboration_id = collaboration_id
         if creator is not None:
             self.creator = creator
-        if publisher is not None:
-            self.publisher = publisher
+        self.publisher = publisher
 
     @property
     def collaboration_id(self):
