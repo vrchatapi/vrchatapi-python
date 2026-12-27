@@ -7,13 +7,21 @@ then
 fi
 rm vrchatapi docs -rf
 
+# The specification writes a nullable reference as `nullable` beside a `$ref`,
+# and the generator's parser drops everything beside a `$ref`. Wrapped in an
+# `allOf`, the reference keeps its `nullable`.
+spec="$(mktemp --suffix=.json)"
+trap 'rm -f "${spec}"' EXIT
+jq 'walk(if type == "object" and has("$ref") and .nullable == true then {allOf: [{"$ref": ."$ref"}], nullable: true} else . end)' \
+  "${1}" > "${spec}" || exit 1
+
 openapi-generator generate \
 -g python-legacy \
 --additional-properties=packageName=vrchatapi,projectName=vrchatapi \
 --git-user-id=vrchatapi \
 --git-repo-id=vrchatapi-python \
 -o . \
--i "${1}" \
+-i "${spec}" \
 --http-user-agent="vrchatapi-py"
 
 # Fix description, keywords, etc...
@@ -31,16 +39,16 @@ sed -i 's/abcdefvrc//g' ./setup.py
 find vrchatapi -type f -exec sed -i '/VRChat API Banner/d' {} \;
 
 # Enable Global cookies
-patch ./vrchatapi/rest.py < ./patches/cookiejar.patch
+patch --no-backup-if-mismatch ./vrchatapi/rest.py < ./patches/cookiejar.patch
 
 # Make 2fa required error readable
-patch ./vrchatapi/rest.py < ./patches/error_2fa_verify_readable.patch
+patch --no-backup-if-mismatch ./vrchatapi/rest.py < ./patches/error_2fa_verify_readable.patch
 
 # Add common symbols to safe path parameter symbols
-patch ./vrchatapi/configuration.py < ./patches/safe_param_symbols.patch
+patch --no-backup-if-mismatch ./vrchatapi/configuration.py < ./patches/safe_param_symbols.patch
 
 # Boolean to lower str conversion for query parameters
-patch ./vrchatapi/api_client.py < ./patches/query_param_bool.patch
+patch --no-backup-if-mismatch ./vrchatapi/api_client.py < ./patches/query_param_bool.patch
 
 # Add URL encoding to basic auth parameters
-patch ./vrchatapi/configuration.py < ./patches/encode_basic_auth.patch
+patch --no-backup-if-mismatch ./vrchatapi/configuration.py < ./patches/encode_basic_auth.patch
