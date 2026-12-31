@@ -4,6 +4,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**access_type** | [**CalendarEventAccess**](CalendarEventAccess.md) |  | [optional] 
 **category** | **str** |  | [optional] 
 **close_instance_after_end_minutes** | **int** |  | [optional] 
 **description** | **str** |  | [optional] 

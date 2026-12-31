@@ -620,7 +620,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **get_info_push_content**
-> InfoPushContent get_info_push_content(entry_id, n=n, next_cursor=next_cursor)
+> InfoPushContent get_info_push_content(entry_id, n=n, next_cursor=next_cursor, language_code=language_code)
 
 Get Content Shelf Results
 
@@ -659,10 +659,11 @@ with vrchatapi.ApiClient(configuration) as api_client:
     entry_id = 'ips_1fddd7dc-7d3f-4fc3-9e0a-f03378d4c520' # str | The ID of a `ContentShelf` entry.
 n = 56 # int | The number of results to return. Only a content source with `pagination` pages. (optional)
 next_cursor = 'next_cursor_example' # str | The `nextCursor` of the previous page. Only a content source with `pagination` pages. (optional)
+language_code = 'ja' # str |  (optional)
 
     try:
         # Get Content Shelf Results
-        api_response = api_instance.get_info_push_content(entry_id, n=n, next_cursor=next_cursor)
+        api_response = api_instance.get_info_push_content(entry_id, n=n, next_cursor=next_cursor, language_code=language_code)
         pprint(api_response)
     except ApiException as e:
         print("Exception when calling MiscellaneousApi->get_info_push_content: %s\n" % e)
@@ -675,6 +676,7 @@ Name | Type | Description  | Notes
  **entry_id** | **str**| The ID of a &#x60;ContentShelf&#x60; entry. | 
  **n** | **int**| The number of results to return. Only a content source with &#x60;pagination&#x60; pages. | [optional] 
  **next_cursor** | **str**| The &#x60;nextCursor&#x60; of the previous page. Only a content source with &#x60;pagination&#x60; pages. | [optional] 
+ **language_code** | **str**|  | [optional] 
 
 ### Return type
 

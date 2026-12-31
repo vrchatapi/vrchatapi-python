@@ -4,6 +4,7 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**allow_group_join_prompt** | **bool** |  | [optional] 
 **banner_id** | **str** |  | [optional] 
 **description** | **str** |  | [optional] 
 **icon_id** | **str** |  | [optional] 
