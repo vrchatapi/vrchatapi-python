@@ -8,6 +8,7 @@ Name | Type | Description | Notes
 **boost** | [**list[InstanceDiscoveryBoost]**](InstanceDiscoveryBoost.md) |  | [optional] 
 **capacity_limit** | [**InstanceDiscoveryCapacityLimit**](InstanceDiscoveryCapacityLimit.md) |  | [optional] 
 **group_hosted** | **bool** |  | [optional] 
+**group_id** | **list[str]** |  | [optional] 
 **max_occupants** | **int** |  | [optional] 
 **min_occupants** | **int** |  | [optional] 
 **min_spots_left** | **int** |  | [optional] 
