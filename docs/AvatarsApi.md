@@ -171,7 +171,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **delete_impostor**
-> delete_impostor(avatar_id)
+> DeleteImpostorResult delete_impostor(avatar_id)
 
 Delete generated Impostor
 
@@ -211,7 +211,8 @@ with vrchatapi.ApiClient(configuration) as api_client:
 
     try:
         # Delete generated Impostor
-        api_instance.delete_impostor(avatar_id)
+        api_response = api_instance.delete_impostor(avatar_id)
+        pprint(api_response)
     except ApiException as e:
         print("Exception when calling AvatarsApi->delete_impostor: %s\n" % e)
 ```
@@ -224,7 +225,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-void (empty response body)
+[**DeleteImpostorResult**](DeleteImpostorResult.md)
 
 ### Authorization
 

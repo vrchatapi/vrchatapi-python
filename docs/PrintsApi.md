@@ -16,7 +16,7 @@ Method | HTTP request | Description
 
 Delete Print
 
-Returns a print.
+Deletes a print. The file holding its image is not deleted with it.
 
 ### Example
 
@@ -79,8 +79,9 @@ void (empty response body)
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | Empty response if successful |  -  |
+**200** | The print is deleted. The response has no body. |  -  |
 **401** | Error response due to missing auth cookie. |  -  |
+**404** | Error response when no print has the requested ID. |  -  |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
